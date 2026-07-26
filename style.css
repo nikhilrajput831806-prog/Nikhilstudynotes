@@ -1,0 +1,212 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f5f7fb;
+color:#222;
+line-height:1.6;
+}
+
+header{
+background:#1565C0;
+color:#fff;
+padding:20px;
+text-align:center;
+}
+
+nav{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+background:#0D47A1;
+}
+
+nav a{
+color:#fff;
+padding:15px 20px;
+text-decoration:none;
+}
+
+nav a:hover{
+background:#1976D2;
+}
+
+section{
+padding:20px;
+margin:20px;
+background:#fff;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.card{
+background:#1565C0;
+color:#fff;
+padding:15px;
+margin:10px 0;
+border-radius:8px;
+}
+
+button{
+background:#1565C0;
+color:#fff;
+border:none;
+padding:10px 18px;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0D47A1;
+}
+
+input,textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+footer{
+background:#0D47A1;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:20px;
+}
+
+@media(max-width:768px){
+nav{
+flex-direction:column;
+}
+
+section{
+margin:10px;
+}
+
+h1{
+font-size:28px;
+}
+}.banner{
+background:linear-gradient(135deg,#1565C0,#42A5F5);
+color:#fff;
+padding:60px 20px;
+text-align:center;
+border-radius:15px;
+margin:20px;
+}
+
+.banner h1{
+font-size:42px;
+}
+
+.banner p{
+margin:15px 0;
+font-size:20px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#fff;
+color:#1565C0;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+}
+
+.quick-links{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:20px;
+}#ncert,
+#papers,
+#quiz{
+    margin:20px;
+}
+
+#ncert h2,
+#papers h2,
+#quiz h2{
+    margin-bottom:15px;
+}#dashboard,
+#favorite,
+#rating,
+#notice{
+margin:20px;
+}
+
+#rating{
+text-align:center;
+font-size:22px;
+font-weight:bold;
+}#admin-panel{
+margin:20px;
+}
+
+#admin-panel button{
+width:100%;
+padding:10px;
+margin-top:10px;
+background:#1565C0;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+#admin-panel button:hover{
+background:#0D47A1;
+}.bottom-nav{
+position:fixed;
+bottom:0;
+left:0;
+width:100%;
+background:#1565C0;
+display:flex;
+justify-content:space-around;
+padding:12px;
+}
+
+.bottom-nav a{
+color:white;
+text-decoration:none;
+font-size:16px;
+}
+
+#language{
+text-align:center;
+}
+
+#language button{
+margin:8px;
+padding:10px 20px;
+}
+
+#profile{
+text-align:center;
+padding-bottom:80px;
+}
+
+#profile img{
+border-radius:50%;
+}#results,
+#bookmark,
+#downloads{
+margin:20px;
+}
+
+#bookmark ul{
+margin-top:10px;
+padding-left:20px;
+}
+
+#bookmark li{
+margin:5px 0;
+}
